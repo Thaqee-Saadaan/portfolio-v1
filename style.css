@@ -1,3 +1,35 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    background-color: #111827;
+    position: sticky;
+    top: 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -7,7 +39,7 @@ body {
 }
 
 header {
-    padding: 60px 20px;
+    padding: 100px 20px;
     background-color: #1e293b;
 }
 
@@ -19,8 +51,36 @@ section {
     background-color: #1e293b;
     margin: 20px auto;
     padding: 20px;
-    width: 60%;
+    max-width: 700px;
+    width: 90%;
     border-radius: 10px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
 }
 
 button {
@@ -28,10 +88,15 @@ button {
     font-size: 16px;
     cursor: pointer;
     border: none;
-    border-radius: 5px;
+    border-radius: 6px;
+    background-color: #38bdf8;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s ease;
 }
 
 button:hover {
-    background-color: #334155;
-    color: white;
+    background-color: #0ea5e9;
 }
+
+
